@@ -67,3 +67,13 @@ public enum Day {
 //super (name, ordinal);
 //}
 //}
+
+
+//WHATEVER INSIDE ENUM IS INSTANCE OF DAY
+// IN ENUM WE CAN GIVE METHODS TO USE ITS FIELDS name() and ordinal()
+// AND other FIELDS can also be given like lower and hindi
+// we set fields are passing in parameter in enum in each instance
+// when we put bracket in any instance in Enum Day class means we r trying to call the constructor so we also
+// make custom constructor accordingly
+// jab ham khud se brackets Laga rhe means ham apna constructor chalana chate h(custom constructor so make custom constructor accordingly
+

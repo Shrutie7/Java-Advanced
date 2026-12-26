@@ -76,3 +76,18 @@ public class ExecutorFramework21 {
         return result;
     }
 }
+
+//ExecutorService(child interface of Executor(dhahcha h jiske upr ExecutorService build h)
+//newFixedThreadPool
+//newSingleThreadExecutor
+//awaitTermination
+//submit --> takes Runnable task / Callable task / Runnable task and result return krana(boz run() return type void) but return type is Future<?>
+//shutdown
+//isShutDown
+//shutDownNow
+
+//Executor
+//execute --> takes Runnable task but return type is void
+
+//ExecutorService Interface extends Executor interface that has method "execute" only (no submit no shutdown nothing)
+//use ExecutorService only instead of Executor (not useful) bcoz ExecutorService extend krri Executor ko and more features provide krri and shutdown krpare h

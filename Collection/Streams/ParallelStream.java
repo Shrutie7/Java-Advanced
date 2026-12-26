@@ -66,7 +66,7 @@ public class ParallelStream {
     private static long factorial(int n){
         long fact = 1;
         for (int i = 2; i <= n; i++) {
-            fact = fact*n;
+            fact = fact*i;
         }
         return fact;
     }
