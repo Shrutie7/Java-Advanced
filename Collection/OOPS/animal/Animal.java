@@ -22,6 +22,7 @@ public class Animal {
     }
 
     //parent class ka method override in cat child class and dog child class
+
     public void makeSound(){
         System.out.println("some sound");
     }

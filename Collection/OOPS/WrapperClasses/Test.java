@@ -13,13 +13,13 @@ public class Test {
 
         Integer b = 1;//b holds a reference to an Integer object representing 1.
         fun3(b);
-        System.out.println(b);//1 //b still points to original integer 1.//Integer is immutable - you cant change the "1 object" to become "2". You can only piint to a new object
+        System.out.println(b);//1 //b still points to original integer 1.//Integer is immutable - you cant change the "1 object" to become "2". You can only point to a new object
 
         Integer c = 2;
         int x = 1;
         int y = 2;
-        System.out.println(x==y);
-        System.out.println(b==c);
+        System.out.println(x==y);//false
+        System.out.println(b==c);//false
         //bcoz b & c are object we can check quality using .equals() method
         System.out.println(b.equals(c));
 

@@ -19,7 +19,7 @@ public interface Animal {
     //without STATIC considers method as static and in interface abstract methods cannot have body so use static keyword to make static method
 //    public void info(){
 //        System.out.println("This is an Animal interface");
-//    } -- NOT ALLOWED
+//    }
 
     //Static method --> can be called only on this interface not from child class
     public static void info(){

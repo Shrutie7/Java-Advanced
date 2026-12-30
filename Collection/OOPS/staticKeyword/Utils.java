@@ -1,8 +1,7 @@
 package Collection.OOPS.staticKeyword;
 
-import java.util.Locale;
 
-public class Utils {
+public class Utils { //isko interface bhi bana sakte h ab iska koi object nhi bana sakta h
 
  public static final double PI;
 
